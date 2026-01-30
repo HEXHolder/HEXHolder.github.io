@@ -1,0 +1,100 @@
+/* Global */
+body {
+  background: #000;
+  color: #fff;
+  font-family: monospace;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 2rem 1.2rem;
+  line-height: 1.55;
+}
+
+/* Headings */
+h1, h2, h3 {
+  font-weight: normal;
+  margin: 2rem 0 0.5rem;
+}
+
+/* Header */
+header {
+  margin-bottom: 2.5rem;
+}
+
+.tagline {
+  color: #aaa;
+  margin: 0.3rem 0 1rem;
+}
+
+/* Navigation */
+nav {
+  margin-bottom: 2rem;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: underline;
+  margin-right: 1rem;
+}
+
+nav a:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* Sections */
+section {
+  margin-bottom: 2rem;
+}
+
+/* Articles */
+article {
+  margin-bottom: 1.8rem;
+}
+
+article a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.date {
+  display: block;
+  font-size: 0.8rem;
+  color: #888;
+  margin: 0.2rem 0 0.5rem;
+}
+
+/* Lists */
+ul {
+  padding-left: 1.2rem;
+}
+
+li {
+  margin-bottom: 0.3rem;
+}
+
+/* Code */
+pre {
+  background: #000;
+  color: #fff;
+  padding: 1rem;
+  overflow-x: auto;
+  border: 1px solid #333;
+}
+
+code {
+  font-family: monospace;
+}
+
+/* Horizontal rule */
+hr {
+  border: none;
+  border-top: 1px solid #333;
+  margin: 2.5rem 0;
+}
+
+/* Footer */
+footer {
+  margin-top: 4rem;
+  font-size: 0.8rem;
+  color: #666;
+}
