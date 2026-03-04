@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Post Title Here</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style-brutalist.css">
+</head>
+<body>
+
+<header>
+  <h1>CyberSecurity101</h1>
+  <p class="tagline">
+    Study notes • CyberSecurity 101 TryHackMe course
+  </p>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="blog.html">Blog</a>
+  </nav>
+</header>
+
+<main>
+
+<section>
+  <p>
+    These notes document my understanding of <strong>[topic]</strong>.
+    Written as part of ongoing study and experimentation.
+    Accuracy improves as understanding improves.
+  </p>
+</section>
+
+<hr>
+
+<section>
+  <h2>Start Your Cyber Security Journey</h2>
+  <p>
+Useful specialised search engines;
+ <section>
+  <h2>Recon resources</h2>
+
+  <ul>
+    <li>
+      <a href="https://www.shodan.io/" target="_blank">Shodan</a> —
+      Internet-wide device search engine.
+    </li>
+
+    <li>
+      <a href="https://search.censys.io/" target="_blank">Censys</a> —
+      Certificate, host, and asset search.
+    </li>
+
+    <li>
+      <a href="https://www.virustotal.com/" target="_blank">VirusTotal</a> —
+      Multi-engine file and hash analysis.
+    </li>
+
+    <li>
+      <a href="https://haveibeenpwned.com/" target="_blank">Have I Been Pwned</a> —
+      Email breach lookup.
+    </li>
+
+    <li>
+      <a href="https://www.cve.org/" target="_blank">CVE</a> —
+      Vulnerability identifier database.
+    </li>
+
+    <li>
+      <a href="https://www.exploit-db.com/" target="_blank">Exploit-DB</a> —
+      Public exploit archive.
+    </li>
+
+    <li>
+      <a href="https://github.com/" target="_blank">GitHub</a> —
+      Source code and security tooling.
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>Linux Fundamentals</h2>
+ 
+  <pre style="white-space: pre-wrap; background: none; border: none; padding: 0; margin: 0; font-family: inherit;">
+ls - listing,to see hidden files use ls -a
+cd - change directory ie cd /Home/Documents
+cat  -concatenate 
+pwd - print working directory
+
+find -name passwords.txt   or if we don’t know the file name but know the file extension the we can use;
+ find -name *.txt
+
+grep - this is very useful for searching a particular line or entries in a file
+
+For example if you wanted to find a particular IP address within in a file;
+
+Grep "91.142.212.80" logFile.log  
+
+For example if you a wanted to search find for the same IP address in  multiple files within the same directory and subdirectories you can use the recursive
+Command -R;
+
+Grep -  -R "91.142.212.80" /etc/
+
+To see with commands use --help ie - ls --help
+
+File system interaction cmds;
+
+touch - createfile
+
+mkdir - create a folder
+
+rm - remove file
+
+rm -R remove directory
+
+cp copy file.When you copy a file you need to rename the new file.So if your copying a file called note .You would do the following;
+
+cp note note2
+
+mv move file ,has similar requirements as copy
+
+mv note note2
+
+</pre>
+
+
+<section>
+  
+<footer>
+  <p>© HexHolder</p>
+</footer>
+
+</body>
+</html>
